@@ -1,0 +1,1 @@
+![vue-free-bubble演示](https://github.com/aoxiaoqiang/vue-free-bubble/raw/master/doc/vue-free-bubble.gif?20180410)
